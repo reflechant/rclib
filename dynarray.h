@@ -88,5 +88,6 @@ struct GENERIC(dynarray)
 #endif // DYNARRAY_IMPL
 
 #undef DYNARRAY_T
+#undef SUFFIX_IMPL
 #undef SUFFIX
 #undef GENERIC
